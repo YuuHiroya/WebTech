@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio - WebTech Indonesia</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="portfolio.css" />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="navbar">
+      <div class="container">
+        <div class="nav-brand">
+          <div class="logo">
+            <div class="logo-icon">
+              <span>W</span>
+            </div>
+            <div class="logo-text">
+              <span class="brand-name">WebtechID</span>
+              <span class="brand-tagline">Indonesia Technology</span>
+            </div>
+          </div>
+        </div>
+        <ul class="nav-menu">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="portfolio.html" class="active">Portfolio</a></li>
+        </ul>
+        <button class="mobile-toggle" id="mobileToggle">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Portfolio Hero -->
+    <section class="hero">
+      <div class="container">
+        <h1 class="hero-title">Portfolio</h1>
+        <p class="hero-subtitle">
+          Explore our successful projects and innovations
+        </p>
+      </div>
+    </section>
+
+    <!-- Portfolio Content -->
+    <main class="main-content">
+      <div class="container">
+        <div class="portfolio-wrapper">
+          <!-- Search Bar -->
+          <div class="search-bar">
+            <input
+              type="text"
+              id="portfolioSearchInput"
+              placeholder="Search projects..."
+            />
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+              <path
+                d="M9 17C13.4183 17 17 13.4183 17 9C17 4.58172 13.4183 1 9 1C4.58172 1 1 4.58172 1 9C1 13.4183 4.58172 17 9 17Z"
+                stroke="#9CA3AF"
+                stroke-width="2"
+              />
+              <path
+                d="M19 19L14.65 14.65"
+                stroke="#9CA3AF"
+                stroke-width="2"
+                stroke-linecap="round"
+              />
+            </svg>
+          </div>
+
+          <!-- Category Filters -->
+          <div class="portfolio-filters">
+            <button class="filter-btn active" data-category="all">All</button>
+            <button class="filter-btn" data-category="web">Web Dev</button>
+            <button class="filter-btn" data-category="mobile">Mobile</button>
+            <button class="filter-btn" data-category="ai">AI & ML</button>
+            <button class="filter-btn" data-category="blockchain">
+              Blockchain
+            </button>
+            <button class="filter-btn" data-category="cloud">Cloud</button>
+          </div>
+
+          <!-- Portfolio Grid -->
+          <div class="portfolio-grid" id="portfolioGrid">
+            <!-- Portfolio Items -->
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- Portfolio Modal -->
+    <div class="portfolio-modal" id="portfolioModal">
+      <div class="modal-content">
+        <button class="modal-close" id="modalCloseBtn">&times;</button>
+        <div class="modal-body" id="modalBody">
+          <!-- Modal content will be dynamically inserted -->
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-section">
+            <div class="footer-logo">
+              <div class="logo-icon">
+                <span>W</span>
+              </div>
+              <div class="logo-text">
+                <span class="brand-name" style="color: white">WebtechID</span>
+                <span class="brand-tagline">Indonesia Technology</span>
+              </div>
+            </div>
+            <p class="footer-desc">
+              Your trusted source for the latest technology news and innovations
+              from Indonesia.
+            </p>
+          </div>
+          <div class="footer-section">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="#">News</a></li>
+              <li><a href="#">Services</a></li>
+              <li><a href="#">Blog</a></li>
+              <li><a href="#">Portfolio</a></li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h4>Resources</h4>
+            <ul>
+              <li><a href="#">Documentation</a></li>
+              <li><a href="#">Community</a></li>
+              <li><a href="#">Support</a></li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h4>Follow Us</h4>
+            <div class="social-links">
+              <a href="#" aria-label="Facebook">
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                >
+                  <path
+                    d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"
+                  />
+                </svg>
+              </a>
+              <a href="#" aria-label="Twitter">
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                >
+                  <path
+                    d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"
+                  />
+                </svg>
+              </a>
+              <a href="#" aria-label="Instagram">
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                >
+                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                  <path
+                    d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"
+                    fill="none"
+                    stroke="#1F2937"
+                    stroke-width="2"
+                  />
+                  <circle cx="17.5" cy="6.5" r="1.5" />
+                </svg>
+              </a>
+              <a href="#" aria-label="LinkedIn">
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                >
+                  <path
+                    d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"
+                  />
+                  <circle cx="4" cy="4" r="2" />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2025 WebTech Indonesia. Designed by : Monica Ernestine</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="portfolio.js"></script>
+  </body>
+</html>
